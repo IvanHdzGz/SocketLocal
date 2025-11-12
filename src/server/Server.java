@@ -46,7 +46,7 @@ public class Server {
                 PrintWriter pout = new PrintWriter(client.getOutputStream(), true);
 
                 // Escribir la fecha en el socket
-                pout.println(new java.util.Date().toString());
+                pout.println(new java.util.Date().toString() + " - Campus Jalpa - " + "Iván H");
 
                 // Cerrar el socet de la conexión con el cliente y reaundar
                 // la escucha para detectar conexiones

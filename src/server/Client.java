@@ -24,7 +24,7 @@ public class Client {
         try {
             // Creamos un socket y conectandose al puerto que ese
             // servidor está escuchando
-            Socket sock = new Socket("127.0.0.1", 6013);
+            Socket sock = new Socket("10.10.21.14", 6013);
 
             // Recibe los datos del servidor
             InputStream in = sock.getInputStream();
